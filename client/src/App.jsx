@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import Header from './components/Header';
+import Footer from './components/Footer';
 import UploadStage from './components/UploadStage';
 import ProcessingStage from './components/ProcessingStage';
 import StagingReview from './components/StagingReview';
@@ -208,6 +209,8 @@ export default function App() {
           />
         )}
       </main>
+
+      <Footer />
 
       {/* Publish Success & Export Modal */}
       <PublishSuccessModal
