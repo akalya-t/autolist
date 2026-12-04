@@ -30,7 +30,7 @@ export default function Footer() {
             rel="noopener noreferrer"
             className="font-semibold text-deepForest hover:underline"
           >
-            Krayon
+            Krayon Web
           </a>
         </p>
 
