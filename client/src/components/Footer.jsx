@@ -25,7 +25,7 @@ export default function Footer() {
         <p className="text-xs text-slateText font-sans">
           Powered by{' '}
           <a
-            href="https://krayon-web.vercel.app/"
+            href="https://krayonagency.in/"
             target="_blank"
             rel="noopener noreferrer"
             className="font-semibold text-deepForest hover:underline"
